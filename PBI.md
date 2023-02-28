@@ -1,4 +1,4 @@
-# Welcome to the outdoor-app wiki!
+# Welcome to the Happy Hikers wiki!
 
 ## Sprint 1
 - As a **customer** I want to **be able to filter products** so that **I can more easily find a specific product.**
