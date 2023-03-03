@@ -16,3 +16,4 @@
 - As a **customer** I want to **follow the company on social media** so that **I can follow news about products and the company.**
 - As a **customer** I want to **see the product reviews from other customers** so that **I can get an idea of the product's quality and performance.**
 - As a **customer** I want to **get newsletters to my email** so that **I can get to know the latest news.**
+- As a **developer** I want to **have a overview over font-size, colors, font-weight ect.** so that **we as a team can synchronized design**
